@@ -8,6 +8,6 @@ Networking is currently handled by Unity's MLAPI [(Documentation)](https://docs-
 
 ## Developer Guides
 
-* [[The game database]]
+* [[The game database|Game Database]]
 * [[Adding a map to the map pool]]
 * [[Creating a new Character]]
