@@ -1,5 +1,3 @@
-# Adding a map to the map pool
-
 Adding a map to the available map pool is a three step process.
 
 ## Make sure the scene is built
