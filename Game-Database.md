@@ -1,0 +1,1 @@
+The Game Database is a static prefab found at the root of the /prefabs/ folder, containing data that should be globally accessible for the entire lifetime of the game. This includes things such as info about available maps and all characters. The game database prefab can then be passed into components that require that information such as user interfaces.
