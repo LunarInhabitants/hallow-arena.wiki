@@ -11,3 +11,4 @@ Networking is currently handled by Unity's MLAPI [(Documentation)](https://docs-
 * [[The game database|Game Database]]
 * [[Adding a map to the map pool]]
 * [[Creating a new Character]]
+* [[Created a networked entity]]
