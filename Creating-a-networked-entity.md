@@ -14,4 +14,4 @@ There is a NetworkManager prefab in the 'Prefabs' root folder. You will now need
 
 ## Spawn your prefab when desired
 
-TODO - See [this guid](https://docs-multiplayer.unity3d.com/docs/mlapi-basics/object-spawning) for info. You need to 'spawn' the object on the server only, meaning you need to use a [ServerRPC](https://docs-multiplayer.unity3d.com/docs/advanced-topics/message-system/serverrpc) call on whatever object is spawning your prefab to tell the server to actually spawn it.
+TODO - See [this guide](https://docs-multiplayer.unity3d.com/docs/mlapi-basics/object-spawning) for info. You need to 'spawn' the object on the server only, meaning you need to use a [ServerRPC](https://docs-multiplayer.unity3d.com/docs/advanced-topics/message-system/serverrpc) call on whatever object is spawning your prefab to tell the server to actually spawn it.
